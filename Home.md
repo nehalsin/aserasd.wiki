@@ -6,19 +6,19 @@
 
 Shri Ganesh Chandra Pant, IG Retd
 
-Adv Pavan Poddar
+Shri Adv Pavan Poddar
 
-Yogacharya Krishna Mishra 
+Shri Yogacharya Krishna Mishra 
 
 Shri Devendra Bahuguna 
 
-Durgesh Nautiyal
+Shri Durgesh Nautiyal
 
-Vinay Bijalwan
+Shri Vinay Bijalwan
 
-Vineeta Bijalwan
+Mrs Vineeta Bijalwan
 
-Nehal Singhal
+Ms Nehal Singhal
 
 ### Actionable practical requirements
 
