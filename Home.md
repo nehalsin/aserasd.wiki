@@ -4,13 +4,13 @@
 
 ### Members
 
-Retd IG Ganesh Pant ji
+Shri Ganesh Chandra Pant, IG Retd
 
 Adv Pavan Poddar
 
-Yogacharya Krishna Mishra ji
+Yogacharya Krishna Mishra 
 
-Devendra Bahuguna ji
+Shri Devendra Bahuguna 
 
 Durgesh Nautiyal
 
@@ -62,7 +62,7 @@ Online classes - Software, Coding, Membership
 
 #### Database of digitised books
 
-Ayurveda library at Poddar Ji's place
+Ayurveda books
 
 #### Company Formation
 
@@ -72,23 +72,6 @@ Large scale
 
 Commercial
 
-### Suggestions by Adv Pavan Poddar ji 
-
-Health
-
-Deities
-
-Nature
-
-Trees
-
-Education Awareness
-
-Festivals
-
-Fasting
-
-Corona Recovery kit minimum cost (Health Product)
 
 ### Economic Model
 
@@ -98,4 +81,4 @@ Starting by IG sir
 
 Earning for people joining it. 
 
-Studio - initial space may be by Poddar ji 
+
