@@ -77,7 +77,7 @@ Commercial
 
 NGO Self Sustainable
 
-Starting by IG sir
+Starting by Shri Ganesh Chandra Pant, IG Retd
 
 Earning for people joining it. 
 
